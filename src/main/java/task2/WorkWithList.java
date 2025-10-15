@@ -1,6 +1,5 @@
 package task2;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
@@ -12,10 +11,10 @@ import java.util.Random;
 public class WorkWithList {
     public static void main(String[] args) {
         Random random = new Random();
-        List<Double> rndList = new ArrayList<>(random
+        List<Double> rndList = random
                 .doubles(100_000, -10_000, 10_000)
                 .boxed()
-                .toList());
+                .toList();
         System.out.println("Не отсортированный список: " + rndList);
         selectionSort(rndList);
         System.out.println("Отсортированный список: " + rndList);
